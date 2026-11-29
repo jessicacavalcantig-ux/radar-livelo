@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T18:28:49Z",
+ "atualizado": "2026-11-29T18:52:08Z",
  "repo": "jessicacavalcantig-ux/radar-livelo",
  "parceiros": [
   {
@@ -628,13 +628,13 @@
   },
   {
    "parceiro": "Civitatis",
-   "taxa_atual": 5.0,
-   "taxa_normal": 1,
+   "taxa_atual": 1.0,
+   "taxa_normal": 1.0,
    "taxa_clube": null,
    "unidade": "R$",
-   "ate": true,
-   "promocao": true,
-   "multiplicador": 5.0,
+   "ate": false,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/civitatis/CIV",
    "categoria": "Viagem e transporte"
   },
@@ -1084,13 +1084,13 @@
   },
   {
    "parceiro": "Foco",
-   "taxa_atual": 8.0,
-   "taxa_normal": 2,
-   "taxa_clube": 12.0,
+   "taxa_atual": 2.0,
+   "taxa_normal": 2.0,
+   "taxa_clube": null,
    "unidade": "R$",
    "ate": false,
-   "promocao": true,
-   "multiplicador": 4.0,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://livelo.com.br/juntar-pontos/parceiros/foco/FOC",
    "categoria": "Moda e esporte"
   },
