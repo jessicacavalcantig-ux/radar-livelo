@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T08:15:41Z",
+ "atualizado": "2026-12-03T12:52:46Z",
  "repo": "jessicacavalcantig-ux/radar-livelo",
  "parceiros": [
   {
@@ -1048,13 +1048,13 @@
   },
   {
    "parceiro": "Farmácias App",
-   "taxa_atual": 1.0,
-   "taxa_normal": 1.0,
-   "taxa_clube": null,
+   "taxa_atual": 7.0,
+   "taxa_normal": 1,
+   "taxa_clube": 9.0,
    "unidade": "R$",
    "ate": false,
-   "promocao": false,
-   "multiplicador": 1.0,
+   "promocao": true,
+   "multiplicador": 7.0,
    "link": "https://livelo.com.br/juntar-pontos/parceiros/farmacias-app/NCC",
    "categoria": "Beleza e saúde"
   },
@@ -1971,18 +1971,6 @@
    "categoria": "Moda e esporte"
   },
   {
-   "parceiro": "Next Seguro Viagem",
-   "taxa_atual": 3.0,
-   "taxa_normal": 3.0,
-   "taxa_clube": null,
-   "unidade": "R$",
-   "ate": false,
-   "promocao": false,
-   "multiplicador": 1.0,
-   "link": "https://livelo.com.br/juntar-pontos/parceiros/next/NXE",
-   "categoria": "Seguros"
-  },
-  {
    "parceiro": "Nike",
    "taxa_atual": 2.0,
    "taxa_normal": 2.0,
@@ -2872,13 +2860,13 @@
   },
   {
    "parceiro": "Universal Assistance – Seguro Viagem",
-   "taxa_atual": 6.0,
-   "taxa_normal": 6.0,
+   "taxa_atual": 12.0,
+   "taxa_normal": 6,
    "taxa_clube": null,
    "unidade": "R$",
    "ate": false,
-   "promocao": false,
-   "multiplicador": 1.0,
+   "promocao": true,
+   "multiplicador": 2.0,
    "link": "https://livelo.com.br/juntar-pontos/parceiros/universal-assistance/AST",
    "categoria": "Seguros"
   },
@@ -2977,18 +2965,6 @@
    "multiplicador": 1.0,
    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/zee.now/ZNW",
    "categoria": "Pet"
-  },
-  {
-   "parceiro": "Zupper",
-   "taxa_atual": 2.0,
-   "taxa_normal": 1,
-   "taxa_clube": null,
-   "unidade": "R$",
-   "ate": false,
-   "promocao": true,
-   "multiplicador": 2.0,
-   "link": "https://www.livelo.com.br/juntar-pontos/parceiros/zupper/ZUP",
-   "categoria": "Outros"
   },
   {
    "parceiro": "Época Cosméticos",
