@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T04:51:36Z",
+ "atualizado": "2026-12-16T20:01:53Z",
  "repo": "jessicacavalcantig-ux/radar-livelo",
  "parceiros": [
   {
@@ -217,18 +217,6 @@
    "multiplicador": 3.75,
    "link": "https://livelo.com.br/juntar-pontos/parceiros/avon/AVN",
    "categoria": "Beleza e saúde"
-  },
-  {
-   "parceiro": "Bagaggio",
-   "taxa_atual": 1.0,
-   "taxa_normal": 1.0,
-   "taxa_clube": null,
-   "unidade": "R$",
-   "ate": false,
-   "promocao": false,
-   "multiplicador": 1.0,
-   "link": "https://livelo.com.br/juntar-pontos/parceiros/bagaggio/BAG",
-   "categoria": "Acessórios e malas"
   },
   {
    "parceiro": "Baianão",
