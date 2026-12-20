@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T15:36:16Z",
+ "atualizado": "2026-12-20T15:50:18Z",
  "repo": "jessicacavalcantig-ux/radar-livelo",
  "parceiros": [
   {
@@ -448,13 +448,13 @@
   },
   {
    "parceiro": "Buser",
-   "taxa_atual": 3.0,
-   "taxa_normal": 2,
+   "taxa_atual": 2.0,
+   "taxa_normal": 2.0,
    "taxa_clube": null,
    "unidade": "R$",
-   "ate": false,
-   "promocao": true,
-   "multiplicador": 1.5,
+   "ate": true,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://livelo.com.br/juntar-pontos/parceiros/buser/BSR",
    "categoria": "Viagem e transporte"
   },
