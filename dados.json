@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T17:27:14Z",
+ "atualizado": "2026-12-25T17:23:52Z",
  "repo": "jessicacavalcantig-ux/radar-livelo",
  "parceiros": [
   {
@@ -1648,13 +1648,13 @@
   },
   {
    "parceiro": "Loja do Mecânico",
-   "taxa_atual": 4.0,
-   "taxa_normal": 1,
-   "taxa_clube": 6.0,
+   "taxa_atual": 1.0,
+   "taxa_normal": 1.0,
+   "taxa_clube": null,
    "unidade": "R$",
-   "ate": true,
-   "promocao": true,
-   "multiplicador": 4.0,
+   "ate": false,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/loja-do-mecanico/LMC",
    "categoria": "Casa e construção"
   },
@@ -1960,13 +1960,13 @@
   },
   {
    "parceiro": "O Boticário",
-   "taxa_atual": 7.0,
-   "taxa_normal": 3,
+   "taxa_atual": 3.0,
+   "taxa_normal": 3.0,
    "taxa_clube": null,
    "unidade": "R$",
-   "ate": true,
-   "promocao": true,
-   "multiplicador": 2.33,
+   "ate": false,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://livelo.com.br/juntar-pontos/parceiros/o-boticario/BOT",
    "categoria": "Beleza e saúde"
   },
@@ -2140,13 +2140,13 @@
   },
   {
    "parceiro": "PneuStore",
-   "taxa_atual": 2.0,
-   "taxa_normal": 1,
+   "taxa_atual": 1.0,
+   "taxa_normal": 1.0,
    "taxa_clube": null,
    "unidade": "R$",
-   "ate": true,
-   "promocao": true,
-   "multiplicador": 2.0,
+   "ate": false,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://livelo.com.br/juntar-pontos/parceiros/pneu-store/CPX",
    "categoria": "Casa e construção"
   },
