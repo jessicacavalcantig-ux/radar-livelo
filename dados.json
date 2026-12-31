@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T22:52:38Z",
+ "atualizado": "2026-12-31T18:12:09Z",
  "repo": "jessicacavalcantig-ux/radar-livelo",
  "parceiros": [
   {
@@ -508,13 +508,13 @@
   },
   {
    "parceiro": "Carrefour Mercado",
-   "taxa_atual": 6.0,
-   "taxa_normal": 1,
+   "taxa_atual": 1.0,
+   "taxa_normal": 1.0,
    "taxa_clube": null,
    "unidade": "R$",
-   "ate": true,
-   "promocao": true,
-   "multiplicador": 6.0,
+   "ate": false,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/carrefour/CRM",
    "categoria": "Marketplaces e mercado"
   },
@@ -797,12 +797,12 @@
   {
    "parceiro": "Decolar",
    "taxa_atual": 6.0,
-   "taxa_normal": 4,
+   "taxa_normal": 6.0,
    "taxa_clube": null,
    "unidade": "US$",
    "ate": true,
-   "promocao": true,
-   "multiplicador": 1.5,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://livelo.com.br/juntar-pontos/parceiros/decolar/DCR",
    "categoria": "Viagem e transporte"
   },
@@ -1024,13 +1024,13 @@
   },
   {
    "parceiro": "Fast Shop",
-   "taxa_atual": 3.0,
-   "taxa_normal": 2,
+   "taxa_atual": 2.0,
+   "taxa_normal": 2.0,
    "taxa_clube": null,
    "unidade": "R$",
    "ate": true,
-   "promocao": true,
-   "multiplicador": 1.5,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST",
    "categoria": "Eletrônicos"
   },
@@ -1357,18 +1357,6 @@
    "multiplicador": 1.0,
    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/kabum/KBM",
    "categoria": "Eletrônicos"
-  },
-  {
-   "parceiro": "Karsten",
-   "taxa_atual": 1.0,
-   "taxa_normal": 1,
-   "taxa_clube": 3.0,
-   "unidade": "R$",
-   "ate": true,
-   "promocao": true,
-   "multiplicador": 3.0,
-   "link": "https://livelo.com.br/juntar-pontos/parceiros/karsten/KRS",
-   "categoria": "Outros"
   },
   {
    "parceiro": "Klabin ForYou",
@@ -1948,13 +1936,13 @@
   },
   {
    "parceiro": "O Boticário",
-   "taxa_atual": 6.0,
-   "taxa_normal": 3,
+   "taxa_atual": 3.0,
+   "taxa_normal": 3.0,
    "taxa_clube": null,
    "unidade": "R$",
-   "ate": true,
-   "promocao": true,
-   "multiplicador": 2.0,
+   "ate": false,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://livelo.com.br/juntar-pontos/parceiros/o-boticario/BOT",
    "categoria": "Beleza e saúde"
   },
@@ -2080,13 +2068,13 @@
   },
   {
    "parceiro": "Petlove Saúde",
-   "taxa_atual": 20.0,
-   "taxa_normal": 6,
-   "taxa_clube": 30.0,
+   "taxa_atual": 6.0,
+   "taxa_normal": 6.0,
+   "taxa_clube": null,
    "unidade": "R$",
-   "ate": true,
-   "promocao": true,
-   "multiplicador": 3.33,
+   "ate": false,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://livelo.com.br/juntar-pontos/parceiros/pet-love-saude/PVS",
    "categoria": "Pet"
   },
@@ -2296,13 +2284,13 @@
   },
   {
    "parceiro": "Renner",
-   "taxa_atual": 3.0,
-   "taxa_normal": 2,
+   "taxa_atual": 2.0,
+   "taxa_normal": 2.0,
    "taxa_clube": null,
    "unidade": "R$",
    "ate": false,
-   "promocao": true,
-   "multiplicador": 1.5,
+   "promocao": false,
+   "multiplicador": 1.0,
    "link": "https://livelo.com.br/juntar-pontos/parceiros/renner/RNN",
    "categoria": "Moda e esporte"
   },
